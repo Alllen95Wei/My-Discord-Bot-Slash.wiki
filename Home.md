@@ -1,4 +1,3 @@
-# ⚠️本Wiki仍在修正中，實際內容請依機器人為準。⚠️
 # 歡迎！這是 **Allen Bot (Slash) !!#6306** 的Wiki。
 
 * 如果你需要指令的詳細說明，請至[指令](https://github.com/Alllen95Wei/My-Discord-Bot/wiki/%E6%8C%87%E4%BB%A4)頁面。
