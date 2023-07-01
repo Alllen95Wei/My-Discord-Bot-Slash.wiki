@@ -8,4 +8,4 @@
 
 ## 聯絡
 如果有任何機器人的問題，可以透過以下管道聯絡Allen Wei：
-* Discord：Allen Why#5877
+* Discord：allen95wei
